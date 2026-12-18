@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" class="l">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Padawan Reserve · Eight Expressions of Sarawak</title>
+<meta name="claude:search" content="Scroll-driven 3D showcase of Padawan Reserve's eight Sarawak bonbons. Each chocolate grows, turns and shrinks in turn with tasting notes, then all eight settle into a gift tray. Light, minimal, drag to rotate. Resembles a product launch microsite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#150d09;--ink:#f3e6d0;--mute:#bba68e;--line:#d4a65a55;--pandan:#d4a65a;--serif:"Cormorant Garamond",Georgia,serif;--sans:Jost,system-ui,sans-serif;color-scheme:dark}
+html.l{overflow:hidden}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(ellipse at 62% 42%,#3b2419,#1d110b 55%,#0d0704);color:var(--ink);font:400 16px/1.65 var(--sans);letter-spacing:.01em}
+#c{position:fixed;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+#c.g{cursor:grabbing}
+#sp{pointer-events:none}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,4vw,48px);pointer-events:none;z-index:3}
+header b{font:600 21px/1 var(--serif);letter-spacing:.2em;color:var(--pandan);text-transform:uppercase}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+header button{pointer-events:auto;border-bottom:1px solid var(--line);padding:8px 0;font-size:14px}
+header button:hover,.again:hover{border-color:var(--ink)}
+.p{position:fixed;z-index:2;pointer-events:none;opacity:0;left:clamp(20px,6vw,88px);top:50%;transform:translateY(-50%);width:min(400px,calc(100vw - 40px))}
+.p h1,.p h2{font:500 clamp(44px,6vw,84px)/.98 var(--serif);letter-spacing:-.01em;margin:0 0 18px;color:#f6e7c9}
+.p h2.s{font-size:clamp(40px,4.6vw,66px)}
+.p p{margin:0 0 14px;color:var(--mute);max-width:36ch}
+.p .n{font:italic 400 20px/1 var(--serif);color:var(--pandan);margin-bottom:14px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13px;color:var(--ink)}
+.hint{font-size:13px;color:var(--mute);margin-top:26px}
+#tp{left:50%;top:auto;bottom:max(28px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);text-align:center;width:min(520px,calc(100vw - 40px))}
+#tp p{margin-inline:auto}
+#tp h2{margin-bottom:10px}
+.again{pointer-events:auto;border-bottom:1px solid var(--line);padding:6px 0;font-size:14px}
+nav{position:fixed;right:clamp(14px,2.4vw,32px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:2px;z-index:3}
+nav button{width:28px;height:22px;display:grid;place-items:center}
+nav i{display:block;width:6px;height:6px;border-radius:50%;background:var(--ink);opacity:.25;transition:.25s}
+nav button[aria-current] i{opacity:1;transform:scale(1.7);background:var(--pandan)}
+nav button:focus-visible,header button:focus-visible,.again:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+#tip{position:fixed;z-index:4;pointer-events:none;opacity:0;background:var(--pandan);color:#1d110b;font-weight:500;font-size:13px;padding:4px 10px;border-radius:99px;transform:translate(-50%,-150%);transition:opacity .15s;white-space:nowrap}
+@media(max-width:800px){.p:not(#tp){top:auto;bottom:max(34px,env(safe-area-inset-bottom,0px));transform:none;width:calc(100vw - 72px)}.p h1{font-size:46px}}
+#ld{position:fixed;inset:0;z-index:10;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#3b2419,#150d09 70%);color:var(--pandan);text-align:center;transition:opacity 1s,visibility 1s}
+#ld.x{opacity:0;visibility:hidden}
+.lm{padding:24px}
+.lm b{display:block;font:500 clamp(32px,7vw,64px)/1 var(--serif);letter-spacing:.16em;color:#f6e7c9;margin:20px 0 12px;text-transform:uppercase}
+.lm span{font:italic 400 clamp(17px,2.6vw,24px)/1.3 var(--serif);color:var(--pandan);letter-spacing:.06em}
+.lm i{display:block;width:min(240px,60vw);height:1px;margin:32px auto 0;background:var(--line);position:relative;overflow:hidden}
+.lm i::after{content:"";position:absolute;inset:0;background:var(--pandan);transform:translateX(-100%);animation:ld 1.9s ease-in-out forwards}
+@keyframes ld{to{transform:none}}
+@media(prefers-reduced-motion:reduce){.lm i::after{animation:none;transform:none}}
+</style>
+</head>
+<body>
+<div id="ld" role="status" aria-label="Loading"><div class="lm"><svg viewBox="0 0 40 46" width="46" height="52" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M20 3C9 10 7 30 20 43 33 30 31 10 20 3Z"/><path d="M20 8v30M20 18l-7-5M20 26l-9-6M20 18l7-5M20 26l9-6"/></svg><b>Padawan Reserve</b><span>Bean to Bar Chocolate Artisans</span><i></i></div></div>
+<canvas id="c" aria-label="Interactive 3D chocolates. Drag to rotate."></canvas>
+<header><b>Padawan Reserve</b><button id="tl">See the tray</button></header>
+<section class="p" id="hp"><h1>Eight Expressions of Sarawak</h1><p>An artisan bonbon collection from bean to bar chocolate artisans. Scroll to meet each one in turn.</p><p class="hint">Drag a chocolate to turn it. Arrow keys also work.</p></section>
+<section class="p" id="ip" aria-live="polite"></section>
+<section class="p" id="tp"><h2 class="s">All eight, together.</h2><p>Hover a bonbon to name it. Click one to go back and taste it again.</p><button class="again" id="top">Back to the start</button></section>
+<nav id="dots" aria-label="Chocolates"></nav>
+<div id="tip"></div>
+<div id="sp"></div>
+<script>setTimeout(function(){var l=document.getElementById("ld");if(l){l.classList.add("x");document.documentElement.classList.remove("l")}},8000)</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const D=[
+{n:"The Jarah Reserve",t:"Rich & velvety",c:"73% single estate dark",d:"A celebration of cacao from Jarah Anak Mangalu in Serian, Tebudu. A pure single estate dark chocolate ganache, encased in chocolate from the very same harvest.",k:"jarah"},
+{n:"Three Shades of Teh C",t:"Silky & creamy",c:"45% Teh C chocolate",d:"Gula apong caramel, pandan white chocolate ganache and tea-infused milk chocolate ganache, encased in Teh C chocolate.",k:"teh"},
+{n:"Apong Gold",t:"Smooth & chewy",c:"73% dark",d:"A luscious butter caramel made with Sarawak’s traditional nipah palm sugar, enveloped in dark chocolate.",k:"apong"},
+{n:"Kerisik Kiss",t:"Chewy & textured",c:"73% dark",d:"Fragrant toasted coconut folded into a sweet fondant, enveloped in dark chocolate.",k:"kerisik"},
+{n:"Pisang in Disguise",t:"Creamy & crispy",c:"73% dark",d:"A creamy banana caramel ganache layered with roasted white chocolate and crispy fritter batter, encased in dark chocolate.",k:"pisang"},
+{n:"Kopi O Kaw Kaw",t:"Creamy & smooth",c:"73% coffee-infused",d:"Locally grown Padawan coffee meets dark chocolate in an intensely aromatic coffee ganache, encased in the same coffee-infused chocolate.",k:"kopi"},
+{n:"Laksa After Dark",t:"Soft & smooth",c:"73% dark",d:"A house-made fondant infused with a signature blend of Sarawak laksa spices, fragrant kasturi lime and a touch of sea salt, encased in dark chocolate.",k:"laksa"},
+{n:"Geronong’s Revenge",t:"Creamy & fiery",c:"46% milk",d:"A silky milk chocolate ganache infused with Sarawak’s fiery cabik geronong, encased in milk chocolate.",k:"gero"}];
+const $=id=>document.getElementById(id),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),E=x=>{x=cl(x);return x*x*(3-2*x)},L=(a,b,t)=>a+(b-a)*t;
+const R=new THREE.WebGLRenderer({canvas:$("c"),antialias:true,alpha:true});
+R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.setPixelRatio(Math.min(2,devicePixelRatio));
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.1,100);
+// studio environment for real chocolate reflections
+{const pm=new THREE.PMREMGenerator(R),es=new THREE.Scene();
+es.add(new THREE.Mesh(new THREE.SphereGeometry(40,32,16),new THREE.MeshBasicMaterial({color:0x2a1b13,side:THREE.BackSide})));
+[[0,14,6,18,8,8,0xffe2b8],[-16,3,4,3,14,5,0xffc77a],[16,2,-2,2,12,4,0xffd9a0],[0,-10,0,30,30,1.2,0x7a5532]].forEach(([x,y,z,w,h,i,c])=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({side:THREE.DoubleSide}));m.material.color.set(c).multiplyScalar(i);m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m)});
+sc.environment=pm.fromScene(es,.02).texture}
+const dl=new THREE.DirectionalLight(0xffffff,.6);dl.position.set(-3,6,5);sc.add(dl);
+const nz=(x,z)=>Math.sin(x*9+Math.sin(z*7)*2)*Math.cos(z*11+x*3)*.5+Math.sin(x*23+z*19)*.25;
+function rbox(w,h,d,r,seg,cr){const g=new THREE.BoxGeometry(w,h,d,seg,seg,seg),p=g.attributes.position,n=g.attributes.normal,v=new THREE.Vector3(),c=new THREE.Vector3(),I=new THREE.Vector3(w/2-r,h/2-r,d/2-r),J=I.clone().negate();
+for(let k=0;k<p.count;k++){v.fromBufferAttribute(p,k);c.copy(v).clamp(J,I);const q=v.clone().sub(c),l=q.length();if(l>1e-6){q.divideScalar(l);v.copy(c).addScaledVector(q,r);n.setXYZ(k,q.x,q.y,q.z)}
+if(cr&&v.y>h/2-.03)v.y+=nz(v.x,v.z)*.05;p.setXYZ(k,v.x,v.y,v.z)}
+if(cr)g.computeVertexNormals();return g}
+function tex(w,h,f){const c=document.createElement("canvas");c.width=w;c.height=h;f(c.getContext("2d"),w,h);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t}
+const choc=(col,map,r=.2)=>new THREE.MeshPhysicalMaterial({color:col,map,roughness:r,clearcoat:1,clearcoatRoughness:.1,envMapIntensity:1.2});
+const paper=new THREE.MeshStandardMaterial({color:0x14100e,roughness:.95,side:THREE.DoubleSide});
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const shadowTex=tex(128,128,(x)=>{const g=x.createRadialGradient(64,64,4,64,64,62);g.addColorStop(0,"rgba(30,15,8,.55)");g.addColorStop(1,"rgba(30,15,8,0)");x.fillStyle=g;x.fillRect(0,0,128,128)});
+const domeTex={
+jarah:()=>tex(512,256,(x,w,h)=>{const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,"#c0794c");g.addColorStop(.45,"#73402a");g.addColorStop(1,"#2b140d");x.fillStyle=g;x.fillRect(0,0,w,h)}),
+teh:()=>tex(512,256,(x,w,h)=>{x.fillStyle="#6f4129";x.fillRect(0,0,w,h);for(let i=0;i<90;i++){let X=rnd(0,w),Y=0;x.strokeStyle=`rgba(${rnd(225,245)|0},${rnd(180,205)|0},${rnd(90,130)|0},${rnd(.5,.95)})`;x.lineWidth=rnd(2,7);x.beginPath();x.moveTo(X,Y);for(;Y<rnd(70,130);){Y+=12;X+=rnd(-9,9);x.lineTo(X,Y)}x.stroke()}}),
+pisang:()=>tex(512,256,(x,w,h)=>{const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,"#4a2518");g.addColorStop(1,"#2a130c");x.fillStyle=g;x.fillRect(0,0,w,h);x.lineCap="round";x.strokeStyle="#e5b42a";x.lineWidth=40;x.beginPath();x.moveTo(30,150);x.bezierCurveTo(90,40,190,60,250,150);x.stroke();x.strokeStyle="#caa066";x.lineWidth=10;x.beginPath();x.moveTo(60,175);x.bezierCurveTo(120,100,190,110,235,175);x.stroke()})};
+function mk(i){const o=D[i],g=new THREE.Group(),tilt=new THREE.Group(),spin=new THREE.Group(),P=new THREE.Group();
+g.add(tilt);tilt.position.y=.75;tilt.add(spin);spin.add(P);P.position.y=-.75;
+const sh=new THREE.Mesh(new THREE.PlaneGeometry(2.8,2.8),new THREE.MeshBasicMaterial({map:shadowTex,transparent:true,depthWrite:false}));sh.rotation.x=-Math.PI/2;sh.position.y=.01;g.add(sh);
+const add=(m,x,y,z)=>{m.position.set(x,y,z);P.add(m);return m};
+if(domeTex[o.k]){const m=add(new THREE.Mesh(new THREE.SphereGeometry(.74,64,48),choc(0xffffff,domeTex[o.k](),.16)),0,.84,0);m.scale.y=.92;
+const cup=new THREE.CylinderGeometry(.8,.58,.5,64,1,true),p=cup.attributes.position;for(let k=0;k<p.count;k++){if(p.getY(k)>0){const a=Math.atan2(p.getZ(k),p.getX(k)),r=.8+Math.sin(a*22)*.04;p.setX(k,Math.cos(a)*r);p.setZ(k,Math.sin(a)*r)}}cup.computeVertexNormals();add(new THREE.Mesh(cup,paper),0,.25,0)}
+else{const col={apong:0x6e4029,kerisik:0x35190f,kopi:0x24130d,laksa:0x3a2216,gero:0x7d4d31}[o.k];
+add(new THREE.Mesh(rbox(1.5,.8,1.5,.17,o.k=="laksa"?30:22,o.k=="laksa"),choc(col,null,o.k=="laksa"?.3:.17)),0,.82,0);
+add(new THREE.Mesh(rbox(1.72,.56,1.72,.2,8),paper),0,.28,0);
+const T=1.22;
+if(o.k=="apong"){const m=add(new THREE.Mesh(new THREE.CircleGeometry(.13,7),new THREE.MeshStandardMaterial({color:0xe3b445,metalness:1,roughness:.28,side:THREE.DoubleSide})),-.42,T,-.4);m.rotation.x=-Math.PI/2;m.scale.set(1,.7,1)}
+if(o.k=="kerisik")for(let k=0;k<26;k++){const m=add(new THREE.Mesh(new THREE.SphereGeometry(.035,8,6),new THREE.MeshStandardMaterial({color:0xf2e8d2,roughness:.7})),rnd(.1,.5),T+.01,rnd(-.5,-.1));m.scale.set(2.2,.5,1);m.rotation.y=rnd(0,3)}
+if(o.k=="gero")for(let k=0;k<16;k++){const m=add(new THREE.Mesh(new THREE.BoxGeometry(.1,.012,.06),new THREE.MeshStandardMaterial({color:k%3?0xd2421c:0xf08a2a,roughness:.55})),rnd(-.55,-.15),T+.01,rnd(-.5,-.1));m.rotation.y=rnd(0,3)}
+if(o.k=="kopi"){const b=add(new THREE.Mesh(new THREE.SphereGeometry(.21,32,20),choc(0x2e190f,null,.3)),0,T+.03,0);b.scale.set(1,.5,.68);b.rotation.y=.4;const s=add(new THREE.Mesh(new THREE.BoxGeometry(.38,.02,.025),new THREE.MeshStandardMaterial({color:0x0c0604})),0,T+.1,0);s.rotation.y=.4}}
+g.userData={i,spin,tilt,ud:0,tud:0,up:0,hv:0};sc.add(g);return g}
+const C=D.map((_,i)=>mk(i));
+// tray
+const TR=new THREE.Group();sc.add(TR);
+{const kraft=new THREE.MeshStandardMaterial({color:0x4a2f1f,roughness:.55}),b=(w,h,d,x,y,z,m=kraft)=>{const q=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);q.position.set(x,y,z);TR.add(q)};
+b(9,.2,5.8,0,.1,0);b(9,.5,.16,0,.4,-2.82);b(9,.5,.16,0,.4,2.82);b(.16,.5,5.8,-4.42,.4,0);b(.16,.5,5.8,4.42,.4,0);
+for(const x of[-1.8,0,1.8])b(.05,.3,5.4,x,.35,0);
+const lt=tex(512,128,(x,w,h)=>{x.fillStyle="#c9a35b";x.fillRect(0,0,w,h);x.fillStyle="#2b1a13";x.textAlign="center";x.font="44px Georgia,serif";x.fillText("PADAWAN",256,58);x.font="26px Georgia,serif";x.fillText("RESERVE · BEAN TO BAR",256,98)});
+b(3.4,.05,.85,0,.33,0,new THREE.MeshStandardMaterial({map:lt,roughness:.9}))}
+const slot=i=>new THREE.Vector3(((i%4)-1.5)*1.8,.2,(i<4?-1.2:1.2));
+// state
+const sp=$("sp");let S=0,last=0,W=1,H=1,ox=1.9,oy=0,tsc=1,portrait=false,mx=0,my=0,hov=-1,drag=null,moved=false;
+const maxS=10.4,stops=[0,...C.map((_,i)=>i+1),9.7],tgt=()=>scrollY/Math.max(1,innerHeight);
+function size(){W=innerWidth;H=innerHeight;R.setSize(W,H);cam.aspect=W/H;cam.updateProjectionMatrix();sp.style.height=(maxS+1)*H+"px";const a=W/H,wide=a>1.05;ox=wide?1.9:0;oy=wide?0:1.1;portrait=a<1;
+const vh=2*10*Math.tan(THREE.MathUtils.degToRad(15)),vw=vh*a;tsc=portrait?Math.min(.88*vw/5.8,.74*vh/9):Math.min(.88*vw/9,.62*vh/5.8)}
+addEventListener("resize",size);size();
+const go=s=>scrollTo({top:s*innerHeight,behavior:"smooth"});
+$("dots").innerHTML=stops.slice(1).map((s,i)=>`<button data-s="${s}" aria-label="${i<8?D[i].n:"Tray"}"><i></i></button>`).join("");
+$("dots").onclick=e=>{const b=e.target.closest("button");if(b)go(+b.dataset.s)};
+$("tl").onclick=()=>go(9.7);$("top").onclick=()=>go(0);
+addEventListener("keydown",e=>{const k=e.key,s=tgt();if("ArrowDown ArrowRight PageDown".includes(k)&&k.length>4){e.preventDefault();go(stops.find(v=>v>s+.3)??s)}
+if("ArrowUp ArrowLeft PageUp".includes(k)&&k.length>4){e.preventDefault();go([...stops].reverse().find(v=>v<s-.3)??0)}});
+// pointer interaction
+const cv=$("c"),ray=new THREE.Raycaster(),pv=new THREE.Vector2(),tip=$("tip");
+const curIdx=()=>cl(Math.round(S<1?0:S-1),0,7);
+cv.addEventListener("pointerdown",e=>{if(S>9)return;drag={x:e.clientX,y:e.clientY};moved=false;cv.setPointerCapture(e.pointerId);cv.classList.add("g")});
+cv.addEventListener("pointermove",e=>{mx=e.clientX/W*2-1;my=e.clientY/H*2-1;tip.style.left=e.clientX+"px";tip.style.top=e.clientY+"px";
+if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(dx,dy)>3)moved=true;drag={x:e.clientX,y:e.clientY};const u=C[curIdx()].userData;u.ud+=dx*.012;u.tud=u.ud;u.up=cl(u.up+dy*.008,-.8,1.2)}
+else if(S>9.3){pv.set(mx,-my);ray.setFromCamera(pv,cam);const h=ray.intersectObjects(C,true)[0];let n=-1;if(h){let o=h.object;while(o&&!o.userData.spin)o=o.parent;n=o?o.userData.i:-1}hov=n;tip.textContent=n>=0?D[n].n:"";tip.style.opacity=n>=0?1:0;cv.style.cursor=n>=0?"pointer":"grab"}});
+const up=()=>{drag=null;cv.classList.remove("g")};cv.addEventListener("pointerup",e=>{if(S>9.3&&hov>=0)go(hov+1);else if(!moved&&S<9){const u=C[curIdx()].userData;u.tud+=Math.PI/2}up()});cv.addEventListener("pointercancel",up);
+const ip=$("ip"),hp=$("hp"),tp=$("tp"),dots=[...$("dots").children];let shown=-1;
+const V=new THREE.Vector3(),LA=new THREE.Vector3(),cA=new THREE.Vector3(0,2.4,8.2),cB=new THREE.Vector3(0,9.2,4.6),lA=new THREE.Vector3(0,.1,0),lB=new THREE.Vector3(0,-.2,-.3);
+function frame(now){requestAnimationFrame(frame);const dt=Math.min(.05,(now-last)/1e3);last=now;
+S+=(tgt()-S)*(1-Math.exp(-dt*7));const t=S<1?-.55*(1-S):Math.min(S-1,7),cu=E((S-8.3)/1.2),cur=curIdx();
+cam.position.lerpVectors(cA,cB,cu);LA.lerpVectors(lA,lB,cu);cam.lookAt(LA);
+TR.visible=cu>.01;TR.rotation.y=portrait?Math.PI/2:0;TR.scale.setScalar(tsc);TR.position.set(0,-.5-(1-cu)*5,portrait?-.2:-.5);TR.updateMatrixWorld();
+C.forEach((g,i)=>{const u=g.userData,d=i-t,ad=Math.abs(d);
+const s0=ad<1?L(.5,1.25,E(1-ad)):.5*(1-E((ad-1)/.5));
+u.ud+=(u.tud-u.ud)*(1-Math.exp(-dt*6));if(i!=cur){u.ud*=.96;u.tud*=.96;u.up*=.95}
+const idle=now*.00025,yaw=-d*1.2+idle+u.ud,pitch=.38*(1-cu)+u.up*(1-cu)+(i==cur?my*.2*(1-cu):0);
+const ui=E((S-8.35-(i%4)*.05-(i>3?.12:0))/.9);
+V.copy(slot(i)).applyMatrix4(TR.matrixWorld);
+const hv=u.hv+=((hov==i&&cu>.9?1:0)-u.hv)*(1-Math.exp(-dt*10));
+const cx=ox*(1-cu),cy=-cl(d,-2.5,2.5)*1.7-.75+oy*(1-cu);
+g.position.set(L(cx,V.x,ui),L(cy,V.y+.02+hv*.35,ui),L(-ad*.8,V.z,ui));
+g.scale.setScalar(L(s0,tsc*1.0,ui)*(1+hv*.08));
+g.visible=g.scale.x>.01;
+u.spin.rotation.y=L(yaw,TR.rotation.y*0+.15*(i%3)-.2+idle*.3*(1-ui)+hv*Math.sin(now*.003)*.1,ui);
+u.tilt.rotation.x=pitch;u.tilt.rotation.z=i==cur?-mx*.1*(1-cu):0});
+// copy
+if(cur!==shown&&S>.3){shown=cur;const o=D[cur];ip.innerHTML=`<div class="n">${cur+1} of 8</div><h2 class="s">${o.n}</h2><p>${o.d}</p><div class="tags"><span>${o.t}</span><span>${o.c}</span></div>`;dots.forEach((b,k)=>k==cur?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"))}
+if(S>9.2)dots.forEach((b,k)=>k==8?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current"));
+const near=1-cl(Math.abs(t-Math.round(t))*2.4),inInfo=cl((S-.4)*2.5)*(1-cl((S-8.5)*1.8));
+hp.style.opacity=cl(1-S*1.8);ip.style.opacity=near*inInfo;ip.style.transform=`translateY(calc(-50% + ${(1-near)*14}px))`;tp.style.opacity=cl((S-9.3)*2);tp.style.pointerEvents=S>9.5?"auto":"none";
+R.render(sc,cam)}
+requestAnimationFrame(frame);
+Promise.all([document.fonts.ready,new Promise(r=>setTimeout(r,Math.max(0,2100-performance.now())))]).then(()=>{$("ld").classList.add("x");document.documentElement.classList.remove("l")});
+</script>
+</body>
+</html>
